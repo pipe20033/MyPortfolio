@@ -92,3 +92,38 @@ footer {
   text-align: center;
   color: #94a3b8;
 }
+ 
+/* Estilos para la sección de contacto */
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  list-style: none;
+  margin-top: 25px;
+}
+
+.contact-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #1e293b;
+  color: #f1f5f9;
+  padding: 12px 20px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.contact-links a:hover {
+  background: #0284c7;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.contact-links i {
+  font-size: 1.2rem;
+  color: #38bdf8;
+}
+
+.contact-links a:hover i {
+  color: #ffffff;
+}
