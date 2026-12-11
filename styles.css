@@ -169,13 +169,17 @@ footer {
   color: #94a3b8;
   font-size: 0.95rem;
 }
-/* Imagen tipo portada en la sección Sobre mí */
+/* Imagen tipo portada ajustada en Sobre mí */
 .about-banner {
-  width: 50%;
-  height: 140px;
+  width: 100%;
+  max-width: 720px; /* Evita que se estire demasiado y la alinea con el texto */
+  height: auto;     /* Permite que la altura se adapte sin cortar la foto */
+  max-height: 360px;
   object-fit: cover;
+  object-position: center;
   border-radius: 10px;
   margin-bottom: 20px;
   border: 1px solid #334155;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
-  }
+  display: block;
+}
