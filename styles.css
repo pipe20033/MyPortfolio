@@ -171,8 +171,8 @@ footer {
 }
 /* Imagen tipo portada en la sección Sobre mí */
 .about-banner {
-  width: 100%;
-  height: 280px;
+  width: 50%;
+  height: 140px;
   object-fit: cover;
   border-radius: 10px;
   margin-bottom: 20px;
